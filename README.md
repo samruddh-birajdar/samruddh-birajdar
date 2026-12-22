@@ -50,44 +50,43 @@ December 2026 – Present
 
 Advanced from 30,000+ registrations to the Top 150, then the Top 15. Refactored a monolithic runner-portfolio app into modular components and wrote Playwright end-to-end tests in TypeScript.
 
-## Tech stack
+## 🧰 Technology Ecosystem
 
-**Languages**
+<div align="center">
 
-<img src="assets/chip-python.svg" height="46" alt="Python" />
-<img src="assets/chip-typescript.svg" height="46" alt="TypeScript" />
-<img src="assets/chip-java.svg" height="46" alt="Java" />
-<img src="assets/chip-c.svg" height="46" alt="C" />
-<img src="assets/chip-cpp.svg" height="46" alt="C++" />
-<img src="assets/chip-sql.svg" height="46" alt="SQL" />
+### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,sql&theme=dark" />
 
-**Backend and data**
+### Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind&theme=dark" />
 
-<img src="assets/chip-fastapi.svg" height="46" alt="FastAPI" />
-<img src="assets/chip-spring-boot.svg" height="46" alt="Spring Boot" />
-<img src="assets/chip-celery.svg" height="46" alt="Celery" />
-<img src="assets/chip-redis.svg" height="46" alt="Redis" />
-<img src="assets/chip-postgresql.svg" height="46" alt="PostgreSQL" />
-<img src="assets/chip-pgvector.svg" height="46" alt="pgvector" />
-<img src="assets/chip-chromadb.svg" height="46" alt="ChromaDB" />
+### Backend, Data & AI
+<img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,postgres,mongodb,redis,sqlite,tensorflow&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/ChromaDB-6B46C1?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20Document%20Intelligence-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
 
-**AI**
+### DevOps, Cloud & Tools
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,aws,azure,gcp,vercel,git,github,vscode&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" />
+<img src="https://img.shields.io/badge/Locust-1F9D55?style=flat-square&logoColor=white" />
 
-<img src="assets/chip-mcp.svg" height="46" alt="MCP" />
-<img src="assets/chip-rag.svg" height="46" alt="RAG" />
-<img src="assets/chip-tensorflow.svg" height="46" alt="TensorFlow" />
-<img src="assets/chip-groq.svg" height="46" alt="Groq" />
-<img src="assets/chip-gemini.svg" height="46" alt="Gemini" />
+### Integrations & Exploration
+<img src="https://img.shields.io/badge/Stripe%20(test%20mode)-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail%20API%20%2F%20SMTP-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Razorpay-learning%20%2F%20exploring-0C2451?style=flat-square&logo=razorpay&logoColor=white" />
 
-**Frontend, testing and DevOps**
-
-<img src="assets/chip-react.svg" height="46" alt="React" />
-<img src="assets/chip-tailwind-css.svg" height="46" alt="Tailwind CSS" />
-<img src="assets/chip-pytest.svg" height="46" alt="Pytest" />
-<img src="assets/chip-playwright.svg" height="46" alt="Playwright" />
-<img src="assets/chip-k6.svg" height="46" alt="k6" />
-<img src="assets/chip-docker.svg" height="46" alt="Docker" />
-<img src="assets/chip-github-actions.svg" height="46" alt="GitHub Actions" />
+</div>
 
 ## Let's connect
 
