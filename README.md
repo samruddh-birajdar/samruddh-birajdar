@@ -145,6 +145,13 @@ A webhook-driven automation platform exploring reliable event processing.
 - Contributing to product requirement analysis and product engineering.
 - Working across mobile and web product development.
 
+**Independent Software Developer — FilingLens (Client Delivery)**  
+*June 2026 – November 2026*
+
+- Architected and delivered a paid invoice and document-processing solution for a commercial client.
+- Built AI-assisted extraction with Azure Document Intelligence and LLMs, with deterministic policy checks and fail-closed validation.
+- Added human review for anomalies, multi-turn document Q&A, and speech interfaces.
+
 **Freelance Software Developer — FinTech & Document AI**  
 *June 2026 – November 2026*
 
